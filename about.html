@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deden | Portfolio | about</title>
+  
+  <!-- font dari Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,700;0,800;1,800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/styleAbout.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="navbar">
+      <!-- Menu Kiri -->
+      <nav class="nav-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+  
+      <a class="logo" href="about.html">PORTOFOLIO</a>
+      
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://instagram.com/dden.aj" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#8E6CEB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+    
+        <a class="avatar" href="#about">
+          <img src="./assets/foto/ppWeb.png" alt="Profile Ardhana">
+        </a>
+        
+        <a class="pill-btn" href="#" onclick="ajakNgobrol()">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4V5z"/></svg>
+          Let's talk
+        </a>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <h1 class="headline">
+          <span class="hl hl-left">
+            <span class="script">Hello, I'M</span>
+            <span class="big">Deden</span>
+          </span>
+          <!-- Teks Judul Kanan -->
+          <span class="hl hl-right">
+            <span class="script">Welcome to</span>
+            <span class="big">About</span>
+            <!-- Gambar bintang kecil -->
+            <svg class="spark" viewBox="0 0 48 48" width="44" height="44"><path d="M24 0l4.2 14.2L40 6l-6.5 12.5L48 24l-14.5 5.5L40 42l-11.8-8.2L24 48l-4.2-14.2L8 42l6.5-12.5L0 24l14.5-5.5L8 6l11.8 8.2z" fill="currentColor"/></svg>
+          </span>
+        </h1>
+
+        <span class="orbit orbit-1"></span>
+        <span class="orbit orbit-2"></span>
+
+        <!-- TEMPAT FOTO DIRI -->
+        <figure class="hero-photo">
+          <img src="" alt="Foto saya">
+        </figure>
+
+        <div class="panel">
+          <div class="panel-left">
+            <h2>Shape Your WORDS<br>Speak Your VOICE</h2>
+            <p class="lead">
+              Hey everyone! Let me introduce myself I’m Deden, a third semester Computer Science Education student at UPI. My daily routine usually revolves around classes, coding, and all things tech. But since last semester, I accidentally (or maybe on purpose, haha) dove into the world of typography and fell head over heels for it. To me, playing around with letterforms and visual layouts is incredibly fun; it lets words 'speak' in their own unique way. So, here I am, trying to bridge the 
+              worlds of coding and the art of type design. Enjoy the site!"
+            </p>
+
+            <a class="cta" href="https://www.instagram.com/dden.aj">
+              Explore Instagram Now
+              <span class="cta-icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </span>
+            </a>
+          </div>
+      
+          <div class="panel-right">
+
+            <!-- Kartu Projek Utama yang Ditampilkan -->
+            <aside class="featured" id="projects">
+              <p class="featured-label">My Picture </p>
+              <article class="card">
+                <img src="./assets/foto/ppWeb.png" alt="Project Mockup">
+                <h3>Deden Ahmad Jamil</h3>
+                <p>Mahasiswa Aktif UPI</p>
+              </article>
+            </aside>
+            
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
